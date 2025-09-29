@@ -14,7 +14,7 @@ const AppContainer = styled.div`
   margin: 0 auto;
   background: white;
   border-radius: 20px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  // box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
   overflow: hidden;
   min-height: 80vh;
 `;
